@@ -20,7 +20,7 @@ from entities.SpecialistModel import SpecialistModel
 from entities.Settings import Settings, GeometricFeaturesSettings, ModelSettings, VelocityFeaturesSettings
 from entities.ExperimentConfig import ExperimentConfig
 from video_processing import process_videos
-from plot import plot_confusion_matrix, plot_training_history
+from plot import plot_confusion_matrix_english, plot_training_history
 
 
 def setup_environment(seed: int) -> np.random.Generator:
@@ -203,7 +203,7 @@ def train_and_evaluate_fold(dataset: Dataset, ordered_signalers: np.ndarray, val
 
         model.save_model(models_fold_path)
         plot_training_history(history, models_fold_path)
-        plot_confusion_matrix(
+        plot_confusion_matrix_english(
             y_test,
             y_pred,
             dataset.unique_classes,
@@ -250,7 +250,7 @@ def aggregate_and_finalize_results(predictions: List[int], labels: List[int], un
         # Fallback if rename fails or folder exists
         final_folder_path = current_models_folder
 
-    plot_confusion_matrix(
+    plot_confusion_matrix_english(
         all_test_labels, 
         all_test_preds, 
         unique_classes, 
