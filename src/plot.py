@@ -41,7 +41,7 @@ def plot_confusion_matrix_english(y_test, y_pred, unique_labels, title: str, mod
     # O values_format='.1%' nativamente usa pontos (ex: 80.0%)
     disp.plot(cmap=plt.cm.Blues, ax=ax, xticks_rotation='vertical', values_format='.1%', colorbar=False, text_kw={'fontsize': 9})
 
-    ax.tick_params(axis='both', which='major', labelsize=18)
+    ax.tick_params(axis='both', which='major', labelsize=9)
     
     # Textos dos eixos atualizados
     ax.set_xlabel('Predicted label', fontsize=16)
