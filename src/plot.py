@@ -71,7 +71,7 @@ def plot_confusion_matrix(y_test, y_pred, unique_labels, title: str, models_fold
     # ax.set_xlabel('Rótulo previsto', fontsize=24)
     # ax.set_ylabel('Rótulo verdadeiro', fontsize=24)
     
-    ax.tick_params(axis='both', which='major', labelsize=18)
+    ax.tick_params(axis='both', which='major', labelsize=9)
     ax.set_xlabel('Rótulo previsto', fontsize=16)
     ax.set_ylabel('Rótulo verdadeiro', fontsize=16)
 
